@@ -43,7 +43,7 @@ public class DBUserDetailsService implements UserDetailsService {
 	public UserDetails loadUserByUsername(String username) throws UsernameNotFoundException {
 		Account account = this.accountRepository.findByUsername(username)
 				.orElseThrow(() -> 
-				new UsernameNotFoundException(String.format("* %s * NOT FOUND", username)));
+				new UsernameNotFoundException(String.format("[%s] not found", username)));
 				
 				return User.builder()
 						.username(account.getUsername())

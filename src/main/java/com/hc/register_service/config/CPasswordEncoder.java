@@ -7,6 +7,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 
 public class CPasswordEncoder implements PasswordEncoder {
 	private static final Logger logger = LoggerFactory.getLogger(CPasswordEncoder.class);
+	
 	PasswordEncoder passwordEncoder;
 	
 	public CPasswordEncoder () {		
